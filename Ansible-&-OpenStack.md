@@ -20,10 +20,10 @@ Kolla provides production-ready containers and deployment tools (Ansible) for op
 * [Kolla on github](https://github.com/openstack/kolla): mirrors openstack git repo
 
 ## Bifrost
-Bifrost is a set of Ansible playbooks that automates the task of deploying a base image onto a set of known hardware using OpenStack Ironic. 
-* [Bifrost documentation]()
+Bifrost is a set of Ansible playbooks that automates the task of deploying a base image onto a set of known hardware using OpenStack [Ironic](https://wiki.openstack.org/wiki/Ironic)(aka: bare metal provisioning).
+* [Bifrost documentation](http://docs.openstack.org/developer/bifrost/): Documentation, including installation information
 * [Bifrost launchpad](): general project organizational information, including info about meetings, bug filing, future plans, etc.
-* [Bifrost project source code]()
+* [Bifrost project source code](http://git.openstack.org/cgit/openstack/bifrost)
 * [Bifrost on github](https://github.com/openstack/bifrost): mirrors openstack git repo
 
 ## Openstack Infrastructure
