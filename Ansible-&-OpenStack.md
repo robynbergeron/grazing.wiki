@@ -1,7 +1,12 @@
 [OpenStack](https://openstack.org) makes clouds. 
 [Ansible](https://ansible.com) helps lots of people with deploying, managing, and consuming OpenStack clouds.
 
-# Ansible in the OpenStack Project
+# Table of Contents
+* 
+* 
+
+# [https://github.com/robynbergeron/grazing/wiki/Ansible-&-OpenStack#ansible-in-the-openstack-project]
+#Ansible in the OpenStack Project
 A number of projects in the OpenStack "big tent" use Ansible for various purposes. 
 
 ## openstack-ansible
