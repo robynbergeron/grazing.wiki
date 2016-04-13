@@ -65,6 +65,7 @@ Plenty of other Ansible + OpenStack usage, examples, playbooks, and roles out th
 * [Ursula](https://github.com/blueboxgroup/ursula): Ansible playbooks for operating OpenStack clouds. From the nice folks at [BlueBox](https://www.blueboxcloud.com/), an IBM company. :rainbow:
 * [ansible-openstack-cloud-launcher](https://github.com/rcarrillocruz/ansible-openstack-cloud-launcher): Deploy things inside an OpenStack Cloud. See [related blog post](http://rcarrillocruz.com/deploying-multiple-openstack-clouds-with-ansible-in-a-data-driven-fashion/) as well (2016/03/30).
 * [femnad/ostrap](https://github.com/femnad/ostrap): Ansible playbooks for a single-node OpenStack installation.
+* [Ansible Dynamic Inventories on the Catalyst Cloud (an OpenStack Cloud)](http://docs.catalystcloud.io/tutorials/ansible-openstack-dynamic-inventory.html)
 
 
 # Recent Blog Posts
